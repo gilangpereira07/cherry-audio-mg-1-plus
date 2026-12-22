@@ -62,3 +62,4 @@ Adopt one habit from day one: set the Master Volume and save an init snapshot be
 Cherry Audio Mg 1 Plus is a trademark of Cherry Audio. Minimoog is a trademark of its respective owner. This page is an independent write-up and is not affiliated with or endorsed by Cherry Audio.
 
 <!-- m:04c6cf2439 -->
+
